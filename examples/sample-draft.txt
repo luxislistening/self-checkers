@@ -1,0 +1,5 @@
+This release ships three small checkers. Each one writes a receipt to a
+local log when it runs. The point is plain: a check that leaves no
+record behind is a check a later audit cannot tell from a check that
+never ran. The tools keep the record so the audit does not have to
+trust memory.

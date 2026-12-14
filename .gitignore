@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+# Checker data belongs in SELF_CHECKERS_HOME, never in the repo.
+*.jsonl
+data/
